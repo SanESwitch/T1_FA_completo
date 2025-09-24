@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\FA_T1_full\\T1_C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A65DE6A6-BB1A-4F55-BC26-371B8041A032}|T1_Python\\T1_Python.pyproj|C:\\Users\\UPN\\Desktop\\FA_T1_full\\T1_C#\\T1_Python\\T1_Python.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A65DE6A6-BB1A-4F55-BC26-371B8041A032}|T1_Python\\T1_Python.pyproj|solutionrelative:T1_Python\\T1_Python.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F14EEF-978A-4168-8214-3F56FBC8537D}|T1_C#\\T1_C#.csproj|c:\\users\\upn\\desktop\\fa_t1_full\\t1_c#\\t1_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F14EEF-978A-4168-8214-3F56FBC8537D}|T1_C#\\T1_C#.csproj|solutionrelative:t1_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\FA_T1_full\\T1_C#\\T1_C#\\Program.cs",
+              "RelativeDocumentMoniker": "T1_C#\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\FA_T1_full\\T1_C#\\T1_C#\\Program.cs",
+              "RelativeToolTip": "T1_C#\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T16:40:40.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "T1_Python.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\FA_T1_full\\T1_C#\\T1_Python\\T1_Python.py",
+              "RelativeDocumentMoniker": "T1_Python\\T1_Python.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\FA_T1_full\\T1_C#\\T1_Python\\T1_Python.py",
+              "RelativeToolTip": "T1_Python\\T1_Python.py",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T16:42:07.806Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

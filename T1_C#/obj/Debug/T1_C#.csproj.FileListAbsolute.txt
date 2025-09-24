@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\FA_T1_full\T1_C#\T1_C#\bin\Debug\T1_C#.exe.config
+C:\Users\UPN\Desktop\FA_T1_full\T1_C#\T1_C#\bin\Debug\T1_C#.exe
+C:\Users\UPN\Desktop\FA_T1_full\T1_C#\T1_C#\bin\Debug\T1_C#.pdb
+C:\Users\UPN\Desktop\FA_T1_full\T1_C#\T1_C#\obj\Debug\T1_C#.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\FA_T1_full\T1_C#\T1_C#\obj\Debug\T1_C#.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\FA_T1_full\T1_C#\T1_C#\obj\Debug\T1_C#.exe
+C:\Users\UPN\Desktop\FA_T1_full\T1_C#\T1_C#\obj\Debug\T1_C#.pdb
+C:\Users\UPN\Desktop\FA_T1_full\T1_C#\T1_C#\obj\Debug\T1_C#.exe.config
